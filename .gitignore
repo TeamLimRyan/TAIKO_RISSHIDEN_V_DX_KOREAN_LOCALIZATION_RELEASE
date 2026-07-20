@@ -1,0 +1,5 @@
+/dist/
+/_verify_extract/
+.DS_Store
+Thumbs.db
+*.log
