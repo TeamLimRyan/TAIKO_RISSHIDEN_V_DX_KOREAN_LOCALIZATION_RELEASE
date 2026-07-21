@@ -1,20 +1,15 @@
 # 태합입지전 V DX 비공식 한국어 패치
 
-Windows판 `태합입지전 V DX` 버전 `1.0.1.0`의 지원 원본 지문과 일치하는 설치본을 위한 비공식 한국어 패처입니다. 텍스트, UI 이미지, 글꼴, 한글 작명 입력과 한국어 레이아웃 보정을 포함합니다.
+> [!WARNING]
+> **현재 v1.0.0 배포를 중단했습니다.** 정식 Steam build `9163702`와 다른 기준본으로 제작되어 정식 Steam 설치를 지원하지 않습니다. 기존 파일을 설치하지 마십시오. 정식 Steam 기준 v1.01을 준비 중입니다.
+
+Windows판 `태합입지전 V DX`용 비공식 한국어 패치 배포 저장소입니다. 텍스트, UI 이미지, 글꼴, 한글 작명 입력과 한국어 레이아웃 보정을 포함합니다.
 
 > 이 프로젝트는 비공식 팬메이드 패치이며 KOEI TECMO GAMES의 공식 제품 또는 지원물이 아닙니다.
 
 ## 다운로드
 
-현재 공개 안정판은 [v1.0.0](https://github.com/TeamLimRyan/TAIKO_RISSHIDEN_V_DX_KOREAN_LOCALIZATION_RELEASE/releases/tag/v1.0.0)입니다.
-
-- 패치 ZIP: [Taiko5DX_Korean_Patcher_v1.0.0.zip](https://github.com/TeamLimRyan/TAIKO_RISSHIDEN_V_DX_KOREAN_LOCALIZATION_RELEASE/releases/download/v1.0.0/Taiko5DX_Korean_Patcher_v1.0.0.zip)
-- ZIP 크기: `175,678,823` bytes
-- ZIP SHA-256: `10358123838408C95E9EA313D714020410D83CD829FEC0AB6FEE50CC2A71A87F`
-- 압축 해제 후 EXE 크기: `182,531,210` bytes
-- 압축 해제 후 EXE SHA-256: `943840C0C828C0E1C42A1BDB8E420BBC15C3CC3DBD2BFA151F753D032F12C2C4`
-
-GitHub가 자동으로 표시하는 `Source code (zip)` 또는 `Source code (tar.gz)`가 아니라 위의 패치 ZIP을 받으십시오.
+현재 설치 가능한 공개 안정판은 없습니다. [v1.0.0](https://github.com/TeamLimRyan/TAIKO_RISSHIDEN_V_DX_KOREAN_LOCALIZATION_RELEASE/releases/tag/v1.0.0)은 호환성 결함으로 배포 중단됐으며, v1.01 배포 전까지 사용하면 안 됩니다.
 
 ## v1.0.0 — 최초 공개 배포
 
@@ -27,14 +22,15 @@ GitHub가 자동으로 표시하는 `Source code (zip)` 또는 `Source code (tar
 
 상세 검증 내역은 [v1.0.0 릴리스 노트](RELEASE_NOTES.md)를 참조하십시오.
 
-## 지원 환경
+## v1.01 예정 지원 환경
 
-- 게임 버전: `1.0.1.0`
-- 지원 원본 `Taiko5DX.exe` SHA-256: `A1DE1F677DD5E2961DE825B01F8F86643852EC7B68FB8D49345E853FEDB5AA26`
+- Steam App ID: `1842810`
+- Steam public build ID: `9163702`
+- 공식 패치 표기: `Ver.1.2.1`
 - 패처 환경: Windows x64
 - 패처 형식: self-contained 단일 EXE로 별도 .NET 설치 불필요
 
-패처는 대상 209개 파일의 크기와 SHA-256을 모두 확인한 뒤에만 적용합니다. 파일이 누락됐거나 다른 모드로 변경된 설치본, 지원 지문과 다른 버전은 덮어쓰지 않습니다.
+v1.01은 정식 Steam 원본에서 다시 산출한 파일 지문과 적용 결과를 검증한 뒤 공개합니다.
 
 ## 설치
 
